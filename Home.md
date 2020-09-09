@@ -7,7 +7,7 @@ $ bundle init
 ```
 The `bundle init` command creates a simple `Gemfile` which you can edit.
 - Next, add any gems that your application depends on. If you care which version of a particular gem that you need, be sure to include an appropriate version restriction:
-```console
+```ruby
 source 'https://rubygems.org'
 
 gem 'sinatra', '~> 1.3.6'
@@ -19,7 +19,7 @@ gem 'rack-bug'
 $ bundle install
 ```
 - To update a gem's version requirements, first modify the Gemfile:
-```console
+```ruby
 source 'https://rubygems.org'
 
 gem 'sinatra', '~> 1.4.5'
